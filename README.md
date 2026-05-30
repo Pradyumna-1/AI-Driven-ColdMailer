@@ -96,3 +96,10 @@ It prevents bad pushes from making it effectively resolving broken dependencies 
    - `VITE_API_URL`: Your newly minted Backend URL + `/api` (e.g., `https://ai-backend.onrender.com/api`)
 5. Click **Deploy**. Vercel will deploy your frontend seamlessly.
 6. **Important**: Remember to go back to Render and update your backend `FRONTEND_URL` Variable to the Vercel domain to dodge tricky CORS errors.
+
+
+
+
+
+
+<!-- https://www.youtube.com/watch?v=Q4z0qAh0VgI -->
